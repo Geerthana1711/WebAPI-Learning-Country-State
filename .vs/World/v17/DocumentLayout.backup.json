@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SRI VASAVI\\Documents\\c# coding\\World\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{862243D7-48B7-4205-AD22-7938529EB207}|World.Web\\World.Web.csproj|c:\\users\\sri vasavi\\documents\\c# coding\\world\\world.web\\pages\\country.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{862243D7-48B7-4205-AD22-7938529EB207}|World.Web\\World.Web.csproj|solutionrelative:world.web\\pages\\country.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{862243D7-48B7-4205-AD22-7938529EB207}|World.Web\\World.Web.csproj|c:\\users\\sri vasavi\\documents\\c# coding\\world\\world.web\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{862243D7-48B7-4205-AD22-7938529EB207}|World.Web\\World.Web.csproj|solutionrelative:world.web\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{862243D7-48B7-4205-AD22-7938529EB207}|World.Web\\World.Web.csproj|c:\\users\\sri vasavi\\documents\\c# coding\\world\\world.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{862243D7-48B7-4205-AD22-7938529EB207}|World.Web\\World.Web.csproj|solutionrelative:world.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9381B06-48FA-445C-9D9D-5EAF44249C2C}|World.API\\World.API.csproj|c:\\users\\sri vasavi\\documents\\c# coding\\world\\world.api\\world.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E9381B06-48FA-445C-9D9D-5EAF44249C2C}|World.API\\World.API.csproj|solutionrelative:world.api\\world.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{862243D7-48B7-4205-AD22-7938529EB207}|World.Web\\World.Web.csproj|c:\\users\\sri vasavi\\documents\\c# coding\\world\\world.web\\pages\\country.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{862243D7-48B7-4205-AD22-7938529EB207}|World.Web\\World.Web.csproj|solutionrelative:world.web\\pages\\country.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "World.API",
+              "DocumentMoniker": "C:\\Users\\SRI VASAVI\\Documents\\c# coding\\World\\World.API\\World.API.csproj",
+              "RelativeDocumentMoniker": "World.API\\World.API.csproj",
+              "ToolTip": "C:\\Users\\SRI VASAVI\\Documents\\c# coding\\World\\World.API\\World.API.csproj",
+              "RelativeToolTip": "World.API\\World.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-16T23:48:27.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\SRI VASAVI\\Documents\\c# coding\\World\\World.Web\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "World.Web\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\SRI VASAVI\\Documents\\c# coding\\World\\World.Web\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "World.Web\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABkAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T23:43:37.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SRI VASAVI\\Documents\\c# coding\\World\\World.Web\\Program.cs",
+              "RelativeDocumentMoniker": "World.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\SRI VASAVI\\Documents\\c# coding\\World\\World.Web\\Program.cs",
+              "RelativeToolTip": "World.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T23:33:01.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Country.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\SRI VASAVI\\Documents\\c# coding\\World\\World.Web\\Pages\\Country.cshtml.cs",
+              "RelativeDocumentMoniker": "World.Web\\Pages\\Country.cshtml.cs",
+              "ToolTip": "C:\\Users\\SRI VASAVI\\Documents\\c# coding\\World\\World.Web\\Pages\\Country.cshtml.cs",
+              "RelativeToolTip": "World.Web\\Pages\\Country.cshtml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAywBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T23:31:00.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Country.cshtml",
+              "DocumentMoniker": "C:\\Users\\SRI VASAVI\\Documents\\c# coding\\World\\World.Web\\Pages\\Country.cshtml",
+              "RelativeDocumentMoniker": "World.Web\\Pages\\Country.cshtml",
+              "ToolTip": "C:\\Users\\SRI VASAVI\\Documents\\c# coding\\World\\World.Web\\Pages\\Country.cshtml",
+              "RelativeToolTip": "World.Web\\Pages\\Country.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T23:30:50.844Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

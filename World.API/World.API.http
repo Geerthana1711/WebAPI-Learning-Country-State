@@ -1,0 +1,6 @@
+@World.API_HostAddress = http://localhost:5078
+
+GET {{World.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

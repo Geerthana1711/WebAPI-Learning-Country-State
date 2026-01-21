@@ -1,0 +1,122 @@
+2026-01-16 23:06:26.623 +00:00 [INF] Now listening on: https://localhost:7195
+2026-01-16 23:06:26.680 +00:00 [INF] Now listening on: http://localhost:5078
+2026-01-16 23:06:26.752 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-16 23:06:26.754 +00:00 [INF] Hosting environment: Development
+2026-01-16 23:06:26.755 +00:00 [INF] Content root path: C:\Users\SRI VASAVI\Documents\c# coding\World\World.API
+2026-01-16 23:06:27.633 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/swagger/index.html - null null
+2026-01-16 23:06:27.856 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/swagger/index.html - 200 null text/html;charset=utf-8 229.5831ms
+2026-01-16 23:06:27.873 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-16 23:06:27.873 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/_vs/browserLink - null null
+2026-01-16 23:06:27.873 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/swagger/index.js - null null
+2026-01-16 23:06:27.892 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/swagger/index.js - 200 null application/javascript;charset=utf-8 18.7091ms
+2026-01-16 23:06:27.907 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/_framework/aspnetcore-browser-refresh.js - 200 16503 application/javascript; charset=utf-8 34.7917ms
+2026-01-16 23:06:27.938 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/_vs/browserLink - 200 null text/javascript; charset=UTF-8 65.8242ms
+2026-01-16 23:06:27.981 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/swagger/v1/swagger.json - null null
+2026-01-16 23:06:28.070 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 89.5024ms
+2026-01-16 23:07:29.174 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/api/Country - null null
+2026-01-16 23:07:29.194 +00:00 [INF] Executing endpoint 'World.API.Controllers.CountryController.GetAll (World.API)'
+2026-01-16 23:07:29.213 +00:00 [INF] Route matched with {action = "GetAll", controller = "Country"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[World.API.DTO.Country.CountryDTO]]] GetAll() on controller World.API.Controllers.CountryController (World.API).
+2026-01-16 23:07:30.587 +00:00 [INF] Executed DbCommand (37ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[ID], [c].[CountryCode], [c].[Name], [c].[ShortName]
+FROM [Countries] AS [c]
+2026-01-16 23:07:30.704 +00:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[World.API.DTO.Country.CountryDTO, World.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-16 23:07:30.718 +00:00 [INF] Executed action World.API.Controllers.CountryController.GetAll (World.API) in 1496.5162ms
+2026-01-16 23:07:30.721 +00:00 [INF] Executed endpoint 'World.API.Controllers.CountryController.GetAll (World.API)'
+2026-01-16 23:07:30.732 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/api/Country - 200 null application/json; charset=utf-8 1559.9742ms
+2026-01-16 23:26:20.009 +00:00 [INF] Now listening on: https://localhost:7195
+2026-01-16 23:26:20.053 +00:00 [INF] Now listening on: http://localhost:5078
+2026-01-16 23:26:20.263 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-16 23:26:20.266 +00:00 [INF] Hosting environment: Development
+2026-01-16 23:26:20.269 +00:00 [INF] Content root path: C:\Users\SRI VASAVI\Documents\c# coding\World\World.API
+2026-01-16 23:26:20.871 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/swagger/index.html - null null
+2026-01-16 23:26:21.122 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/swagger/index.html - 200 null text/html;charset=utf-8 253.5764ms
+2026-01-16 23:26:21.141 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/swagger/index.js - null null
+2026-01-16 23:26:21.141 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-16 23:26:21.141 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/_vs/browserLink - null null
+2026-01-16 23:26:21.153 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/swagger/index.js - 200 null application/javascript;charset=utf-8 12.118ms
+2026-01-16 23:26:21.172 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/_framework/aspnetcore-browser-refresh.js - 200 16503 application/javascript; charset=utf-8 31.6075ms
+2026-01-16 23:26:21.206 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/_vs/browserLink - 200 null text/javascript; charset=UTF-8 65.1284ms
+2026-01-16 23:26:21.252 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/swagger/v1/swagger.json - null null
+2026-01-16 23:26:21.309 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 57.9507ms
+2026-01-16 23:44:34.855 +00:00 [INF] Now listening on: https://localhost:7195
+2026-01-16 23:44:34.944 +00:00 [INF] Now listening on: http://localhost:5078
+2026-01-16 23:44:35.011 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-16 23:44:35.013 +00:00 [INF] Hosting environment: Development
+2026-01-16 23:44:35.015 +00:00 [INF] Content root path: C:\Users\SRI VASAVI\Documents\c# coding\World\World.API
+2026-01-16 23:44:35.913 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/swagger/index.html - null null
+2026-01-16 23:44:36.178 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/swagger/index.html - 200 null text/html;charset=utf-8 272.1313ms
+2026-01-16 23:44:36.209 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-16 23:44:36.209 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/swagger/index.js - null null
+2026-01-16 23:44:36.215 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/_vs/browserLink - null null
+2026-01-16 23:44:36.223 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/swagger/index.js - 200 null application/javascript;charset=utf-8 14.0375ms
+2026-01-16 23:44:36.250 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/_framework/aspnetcore-browser-refresh.js - 200 16503 application/javascript; charset=utf-8 40.5608ms
+2026-01-16 23:44:36.300 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/_vs/browserLink - 200 null text/javascript; charset=UTF-8 85.0903ms
+2026-01-16 23:44:36.423 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/swagger/v1/swagger.json - null null
+2026-01-16 23:44:36.501 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 78.2131ms
+2026-01-16 23:46:26.950 +00:00 [INF] Now listening on: https://localhost:7195
+2026-01-16 23:46:26.992 +00:00 [INF] Now listening on: http://localhost:5078
+2026-01-16 23:46:27.048 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-16 23:46:27.050 +00:00 [INF] Hosting environment: Development
+2026-01-16 23:46:27.052 +00:00 [INF] Content root path: C:\Users\SRI VASAVI\Documents\c# coding\World\World.API
+2026-01-16 23:46:28.092 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/swagger/index.html - null null
+2026-01-16 23:46:28.290 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/swagger/index.html - 200 null text/html;charset=utf-8 207.6358ms
+2026-01-16 23:46:28.310 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/swagger/index.js - null null
+2026-01-16 23:46:28.310 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-16 23:46:28.315 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/swagger/index.js - 200 null application/javascript;charset=utf-8 5.4541ms
+2026-01-16 23:46:28.320 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/_vs/browserLink - null null
+2026-01-16 23:46:28.331 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/_framework/aspnetcore-browser-refresh.js - 200 16503 application/javascript; charset=utf-8 22.1551ms
+2026-01-16 23:46:28.385 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/_vs/browserLink - 200 null text/javascript; charset=UTF-8 65.093ms
+2026-01-16 23:46:28.444 +00:00 [INF] Request starting HTTP/2 GET https://localhost:7195/swagger/v1/swagger.json - null null
+2026-01-16 23:46:28.523 +00:00 [INF] Request finished HTTP/2 GET https://localhost:7195/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 79.0129ms
+2026-01-16 23:48:49.671 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/swagger/index.html - null null
+2026-01-16 23:48:49.716 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-16 23:48:49.730 +00:00 [INF] Hosting environment: Development
+2026-01-16 23:48:49.731 +00:00 [INF] Content root path: C:\Users\SRI VASAVI\Documents\c# coding\World\World.API
+2026-01-16 23:48:50.008 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/swagger/index.html - 200 null text/html;charset=utf-8 340.8914ms
+2026-01-16 23:48:50.020 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/swagger/index.js - null null
+2026-01-16 23:48:50.020 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-16 23:48:50.021 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/_vs/browserLink - null null
+2026-01-16 23:48:50.033 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/swagger/index.js - 200 null application/javascript;charset=utf-8 13.2253ms
+2026-01-16 23:48:50.039 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/_framework/aspnetcore-browser-refresh.js - 200 16503 application/javascript; charset=utf-8 14.4524ms
+2026-01-16 23:48:50.080 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/_vs/browserLink - 200 null text/javascript; charset=UTF-8 59.7498ms
+2026-01-16 23:48:50.127 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/swagger/v1/swagger.json - null null
+2026-01-16 23:48:50.172 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 45.6987ms
+2026-01-16 23:49:50.804 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/swagger/index.html - null null
+2026-01-16 23:49:50.854 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-16 23:49:50.862 +00:00 [INF] Hosting environment: Development
+2026-01-16 23:49:50.862 +00:00 [INF] Content root path: C:\Users\SRI VASAVI\Documents\c# coding\World\World.API
+2026-01-16 23:49:51.168 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/swagger/index.html - 200 null text/html;charset=utf-8 372.6138ms
+2026-01-16 23:49:51.181 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/swagger/index.js - null null
+2026-01-16 23:49:51.181 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-16 23:49:51.184 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/_vs/browserLink - null null
+2026-01-16 23:49:51.220 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/swagger/index.js - 200 null application/javascript;charset=utf-8 38.8579ms
+2026-01-16 23:49:51.225 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/_framework/aspnetcore-browser-refresh.js - 200 16503 application/javascript; charset=utf-8 41.9244ms
+2026-01-16 23:49:51.290 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/_vs/browserLink - 200 null text/javascript; charset=UTF-8 105.587ms
+2026-01-16 23:49:51.347 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/swagger/v1/swagger.json - null null
+2026-01-16 23:49:51.370 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 23.516ms
+2026-01-16 23:50:53.060 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/swagger/index.html - null null
+2026-01-16 23:50:53.116 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-16 23:50:53.129 +00:00 [INF] Hosting environment: Development
+2026-01-16 23:50:53.130 +00:00 [INF] Content root path: C:\Users\SRI VASAVI\Documents\c# coding\World\World.API
+2026-01-16 23:50:53.434 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/_vs/browserLink - null null
+2026-01-16 23:50:53.437 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-16 23:50:53.450 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/swagger/index.html - 200 null text/html;charset=utf-8 377.1686ms
+2026-01-16 23:50:53.460 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/swagger/index.js - null null
+2026-01-16 23:50:53.473 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/swagger/index.js - 200 null application/javascript;charset=utf-8 12.975ms
+2026-01-16 23:50:53.475 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/_framework/aspnetcore-browser-refresh.js - 200 16503 application/javascript; charset=utf-8 35.2337ms
+2026-01-16 23:50:53.563 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/_vs/browserLink - 200 null text/javascript; charset=UTF-8 129.0639ms
+2026-01-16 23:50:53.629 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/swagger/v1/swagger.json - null null
+2026-01-16 23:50:53.681 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 52.2203ms
+2026-01-16 23:51:16.100 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/swagger/index.html - null null
+2026-01-16 23:51:16.163 +00:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-16 23:51:16.171 +00:00 [INF] Hosting environment: Development
+2026-01-16 23:51:16.171 +00:00 [INF] Content root path: C:\Users\SRI VASAVI\Documents\c# coding\World\World.API
+2026-01-16 23:51:16.429 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/swagger/index.html - 200 null text/html;charset=utf-8 343.5352ms
+2026-01-16 23:51:16.446 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-16 23:51:16.446 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/swagger/index.js - null null
+2026-01-16 23:51:16.455 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/swagger/index.js - 200 null application/javascript;charset=utf-8 5.2513ms
+2026-01-16 23:51:16.460 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/_framework/aspnetcore-browser-refresh.js - 200 16503 application/javascript; charset=utf-8 9.1765ms
+2026-01-16 23:51:16.461 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/_vs/browserLink - null null
+2026-01-16 23:51:16.535 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/_vs/browserLink - 200 null text/javascript; charset=UTF-8 71.779ms
+2026-01-16 23:51:16.597 +00:00 [INF] Request starting HTTP/2 GET https://localhost:44376/swagger/v1/swagger.json - null null
+2026-01-16 23:51:16.635 +00:00 [INF] Request finished HTTP/2 GET https://localhost:44376/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 38.3378ms
